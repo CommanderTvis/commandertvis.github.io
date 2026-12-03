@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds", "delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.localpasskeys.verifier",
+      "sha256_cert_fingerprints": ["83:15:6C:9F:72:B5:1D:95:43:9D:7D:A7:EF:25:A1:1A:4E:44:5A:D3:9E:87:E3:56:87:8A:D0:F2:71:79:3A:A0"]
+    }
+  }
+]
